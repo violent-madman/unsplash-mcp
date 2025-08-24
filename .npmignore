@@ -1,0 +1,13 @@
+src/
+*.ts
+!build/
+.git/
+.github/
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+tsconfig.json
+.vscode/
+.idea/

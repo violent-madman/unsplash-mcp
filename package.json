@@ -1,0 +1,45 @@
+{
+  "name": "@violent-madman/unsplash-mcp",
+  "version": "1.0.0",
+  "description": "Unsplash MCP server for easy stock image integration with Claude Code",
+  "keywords": ["mcp", "unsplash", "stock-images", "claude", "ai", "images"],
+  "author": "violent-madman",
+  "license": "MIT",
+  "type": "module",
+  "main": "./build/index.js",
+  "bin": {
+    "unsplash-mcp": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "dev": "tsx src/index.ts",
+    "prepare": "npm run build",
+    "test": "npm run build && node build/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/violent-madman/unsplash-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/violent-madman/unsplash-mcp/issues"
+  },
+  "homepage": "https://github.com/violent-madman/unsplash-mcp#readme"
+}
